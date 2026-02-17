@@ -1,0 +1,55 @@
+body {
+    background-image: url("fm\ clg.jpg");
+    background-size: cover;
+
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    text color:black;
+    max-width: 800px;
+    margin: 50px auto;
+    background: #ffffff18;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(210, 207, 207, 0);
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    color: #333;
+}
+
+h2 {
+    font-size: 24px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    font-size: 18px;
+    background: #036c18c0;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+
+}
+
+ul li a:hover {
+    background: #ebbb79;
+}
